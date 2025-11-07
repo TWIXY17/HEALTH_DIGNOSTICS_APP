@@ -9,7 +9,7 @@ import time
 # =============================
 # Initialization
 # =============================
-client = genai.Client(api_key="AIzaSyBmRet1PvcdC-_omO4jh_j4kSHQTU3oKKE")
+client = genai.Client(api_key="AIzaSyBmRet1PvcdC-_omO4jh_j4kSHQTU3oKKEz")
 recognizer = sr.Recognizer()
 engine = pyttsx3.init()
 engine.setProperty('rate', 170)
